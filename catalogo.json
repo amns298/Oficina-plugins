@@ -214,10 +214,10 @@
         "id":  "sqlite-python",
         "nome":  "Base de dados SQLite (Python)",
         "descricao":  "Uma base de dados local pronta para scripts e apps Python (sqlite3, que já vem com o Python): guardar, ler, procurar e apagar.",
-        "versao":  "1.0.0",
+        "versao":  "1.1.0",
         "tipo":  "componente",
         "autor":  "Oficina",
-        "zip":  "plugins/sqlite-python-1.0.0.zip",
+        "zip":  "plugins/sqlite-python-1.1.0.zip",
         "tipos":  [
                       "python"
                   ],
@@ -228,16 +228,16 @@
                          "muitos registos",
                          "base dados"
                      ],
-        "sha256":  "39137FB4933859EF831F572DC4B93EFF8E2E6A353B618BA755ECED9517047D53"
+        "sha256":  "3F9E2360040850A217AEF9FFB1221120877B738BD3DD6D4E7826C753D75F413B"
     },
     {
         "id":  "sqlite-windows",
         "nome":  "Base de dados SQLite (Windows)",
         "descricao":  "Uma base de dados local pronta para apps Windows: guardar, ler, procurar e apagar registos, num ficheiro ao lado do programa. A IA só chama os métodos.",
-        "versao":  "1.0.0",
+        "versao":  "1.1.0",
         "tipo":  "componente",
         "autor":  "Oficina",
-        "zip":  "plugins/sqlite-windows-1.0.0.zip",
+        "zip":  "plugins/sqlite-windows-1.1.0.zip",
         "tipos":  [
                       "windows"
                   ],
@@ -248,7 +248,7 @@
                          "muitos registos",
                          "base dados"
                      ],
-        "sha256":  "208AC5F3961DF56DA9E8992A477A310C412039B405E8C8C38BEFD12843485134"
+        "sha256":  "5F9C3233575C0A1DA181A312F1B54E52AB4EBD99A2AAFBBB5B61BF31C3B4CE2B"
     },
     {
         "id":  "supabase-web",
