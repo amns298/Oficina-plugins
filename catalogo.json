@@ -1,0 +1,32 @@
+[
+    {
+        "id":  "acentos-estragados",
+        "nome":  "Acentos estragados",
+        "descricao":  "Verificação: procura textos com acentos estragados pela codificação errada (Ã©, Ã£, â€ ou �) nos ficheiros da app.",
+        "versao":  "1.0.0",
+        "tipo":  "verificacao",
+        "autor":  "Oficina",
+        "zip":  "plugins/acentos-estragados-1.0.0.zip",
+        "sha256":  "4083839A6ED47F2B5BAB16D5C6137073CDFEE8B654FD5ADD98C42EFCADF0EC79"
+    },
+    {
+        "id":  "exportar-zip",
+        "nome":  "Exportar para ZIP",
+        "descricao":  "Guarda o código da app aberta num .zip em Documentos\\Oficina\\Exportados (sem bin, obj, .git nem .oficina), para enviar a alguém.",
+        "versao":  "1.0.0",
+        "tipo":  "comando",
+        "autor":  "Oficina",
+        "zip":  "plugins/exportar-zip-1.0.0.zip",
+        "sha256":  "E8FA4189BC89A3D1983E22B22BD6C9CAE1BBF0FEB4D2251C5FEFCA977FFB57E2"
+    },
+    {
+        "id":  "textos-acessiveis",
+        "nome":  "Textos acessíveis",
+        "descricao":  "Regras para a IA: botões com nome para leitores de ecrã, imagens com texto alternativo e letra legível.",
+        "versao":  "1.0.0",
+        "tipo":  "regras",
+        "autor":  "Oficina",
+        "zip":  "plugins/textos-acessiveis-1.0.0.zip",
+        "sha256":  "8B0D4328619EA6A900165DB0598406E25F5CDF5FD03AA36025D36FDE646E6289"
+    }
+]
