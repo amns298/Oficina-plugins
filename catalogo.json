@@ -7,6 +7,12 @@
         "tipo":  "verificacao",
         "autor":  "Oficina",
         "zip":  "plugins/acentos-estragados-1.0.0.zip",
+        "tipos":  [
+
+                  ],
+        "gatilhos":  [
+
+                     ],
         "sha256":  "4083839A6ED47F2B5BAB16D5C6137073CDFEE8B654FD5ADD98C42EFCADF0EC79"
     },
     {
@@ -17,6 +23,16 @@
         "tipo":  "componente",
         "autor":  "Oficina",
         "zip":  "plugins/basedados-web-1.0.0.zip",
+        "tipos":  [
+                      "web"
+                  ],
+        "gatilhos":  [
+                         "base de dados",
+                         "bases de dados",
+                         "indexeddb",
+                         "muitos registos",
+                         "base dados"
+                     ],
         "sha256":  "41E3B9084C04935F1C6E65280498DA0A78375769EF2D367C4B9FCB6CB817E7AF"
     },
     {
@@ -27,6 +43,12 @@
         "tipo":  "comando",
         "autor":  "Oficina",
         "zip":  "plugins/cloudflare-api-1.0.0.zip",
+        "tipos":  [
+                      "web"
+                  ],
+        "gatilhos":  [
+
+                     ],
         "sha256":  "19C4EBA2BEA9C561CA079B991203F3A09492FA54FB54423237FAA038E4A219CD"
     },
     {
@@ -37,6 +59,16 @@
         "tipo":  "componente",
         "autor":  "Oficina",
         "zip":  "plugins/cloudflare-d1-1.0.0.zip",
+        "tipos":  [
+                      "web"
+                  ],
+        "gatilhos":  [
+                         "cloudflare",
+                         "d1",
+                         "partilhar os dados",
+                         "dados partilhados",
+                         "sincronizar"
+                     ],
         "sha256":  "3C03DC2BF3E9C898F75358A620004F9405CAD386D39C7010179EB35410A017C1"
     },
     {
@@ -47,6 +79,12 @@
         "tipo":  "comando",
         "autor":  "Oficina",
         "zip":  "plugins/cloudflare-pages-1.0.0.zip",
+        "tipos":  [
+                      "web"
+                  ],
+        "gatilhos":  [
+
+                     ],
         "sha256":  "44EC6DF7E02C140D40D7001CE30DA0ABC9226A2C737986B413F1CF53759D2FAE"
     },
     {
@@ -57,6 +95,16 @@
         "tipo":  "componente",
         "autor":  "Oficina",
         "zip":  "plugins/codigos-qr-1.0.0.zip",
+        "tipos":  [
+                      "windows"
+                  ],
+        "gatilhos":  [
+                         "qr",
+                         "código qr",
+                         "codigo qr",
+                         "qrcode",
+                         "códigos qr"
+                     ],
         "sha256":  "DE41E54DD7614337A5C7A43AC081DF9B59D48A11C4E2D071DADB72531D544D47"
     },
     {
@@ -67,6 +115,17 @@
         "tipo":  "componente",
         "autor":  "Oficina",
         "zip":  "plugins/exportar-imprimir-1.0.0.zip",
+        "tipos":  [
+                      "windows"
+                  ],
+        "gatilhos":  [
+                         "exportar",
+                         "excel",
+                         "csv",
+                         "imprimir",
+                         "impressão",
+                         "pdf"
+                     ],
         "sha256":  "55716EDEC37C2EB6DBE4AD0187410987DF7926D8BD9007BA830F27C4826B0A7E"
     },
     {
@@ -77,6 +136,12 @@
         "tipo":  "comando",
         "autor":  "Oficina",
         "zip":  "plugins/exportar-zip-1.0.0.zip",
+        "tipos":  [
+
+                  ],
+        "gatilhos":  [
+
+                     ],
         "sha256":  "E8FA4189BC89A3D1983E22B22BD6C9CAE1BBF0FEB4D2251C5FEFCA977FFB57E2"
     },
     {
@@ -87,6 +152,13 @@
         "tipo":  "componente",
         "autor":  "Oficina",
         "zip":  "plugins/firebase-web-1.0.0.zip",
+        "tipos":  [
+                      "web"
+                  ],
+        "gatilhos":  [
+                         "firebase",
+                         "firestore"
+                     ],
         "sha256":  "E072CCF0F7A1E6A9BFE0F7A549986971CB63C8C6956874AA74AE5A53001BBF0D"
     },
     {
@@ -97,6 +169,13 @@
         "tipo":  "comando",
         "autor":  "Oficina",
         "zip":  "plugins/icones-1.0.0.zip",
+        "tipos":  [
+                      "windows",
+                      "web"
+                  ],
+        "gatilhos":  [
+
+                     ],
         "sha256":  "AD3081B967ABA0B420BF5580C9955F621BEBD753B16E6BD088D466A4C944C7E7"
     },
     {
@@ -107,6 +186,12 @@
         "tipo":  "verificacao",
         "autor":  "Oficina",
         "zip":  "plugins/portugues-pt-1.0.0.zip",
+        "tipos":  [
+
+                  ],
+        "gatilhos":  [
+
+                     ],
         "sha256":  "D60431273E38742193D0AEAF3249BF24B93293B87FE2C17E3B20CCB6582F54A7"
     },
     {
@@ -117,6 +202,12 @@
         "tipo":  "verificacao",
         "autor":  "Oficina",
         "zip":  "plugins/segredos-1.0.0.zip",
+        "tipos":  [
+
+                  ],
+        "gatilhos":  [
+
+                     ],
         "sha256":  "3A5180125FA970521A522411FC2F84CD104AE2F32F71A1467297A48CE1450518"
     },
     {
@@ -127,6 +218,16 @@
         "tipo":  "componente",
         "autor":  "Oficina",
         "zip":  "plugins/sqlite-python-1.0.0.zip",
+        "tipos":  [
+                      "python"
+                  ],
+        "gatilhos":  [
+                         "base de dados",
+                         "bases de dados",
+                         "sqlite",
+                         "muitos registos",
+                         "base dados"
+                     ],
         "sha256":  "39137FB4933859EF831F572DC4B93EFF8E2E6A353B618BA755ECED9517047D53"
     },
     {
@@ -137,6 +238,16 @@
         "tipo":  "componente",
         "autor":  "Oficina",
         "zip":  "plugins/sqlite-windows-1.0.0.zip",
+        "tipos":  [
+                      "windows"
+                  ],
+        "gatilhos":  [
+                         "base de dados",
+                         "bases de dados",
+                         "sqlite",
+                         "muitos registos",
+                         "base dados"
+                     ],
         "sha256":  "208AC5F3961DF56DA9E8992A477A310C412039B405E8C8C38BEFD12843485134"
     },
     {
@@ -147,6 +258,12 @@
         "tipo":  "componente",
         "autor":  "Oficina",
         "zip":  "plugins/supabase-web-1.0.0.zip",
+        "tipos":  [
+                      "web"
+                  ],
+        "gatilhos":  [
+                         "supabase"
+                     ],
         "sha256":  "CD2A4D6F5AC3BD10FAD5BBF18FDF35DA777B24AC05CEE749361D4EE732076858"
     },
     {
@@ -157,6 +274,12 @@
         "tipo":  "regras",
         "autor":  "Oficina",
         "zip":  "plugins/textos-acessiveis-1.0.0.zip",
+        "tipos":  [
+
+                  ],
+        "gatilhos":  [
+
+                     ],
         "sha256":  "8B0D4328619EA6A900165DB0598406E25F5CDF5FD03AA36025D36FDE646E6289"
     }
 ]
