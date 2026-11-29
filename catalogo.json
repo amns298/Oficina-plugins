@@ -1,285 +1,259 @@
 [
-    {
-        "id":  "acentos-estragados",
-        "nome":  "Acentos estragados",
-        "descricao":  "Verificação: procura textos com acentos estragados pela codificação errada (Ã©, Ã£, â€ ou �) nos ficheiros da app.",
-        "versao":  "1.0.0",
-        "tipo":  "verificacao",
-        "autor":  "Oficina",
-        "zip":  "plugins/acentos-estragados-1.0.0.zip",
-        "tipos":  [
-
-                  ],
-        "gatilhos":  [
-
-                     ],
-        "sha256":  "4083839A6ED47F2B5BAB16D5C6137073CDFEE8B654FD5ADD98C42EFCADF0EC79"
-    },
-    {
-        "id":  "basedados-web",
-        "nome":  "Base de dados no navegador (web)",
-        "descricao":  "Uma base de dados pronta para páginas web (IndexedDB), que aguenta muitos registos ao contrário do localStorage: guardar, ler, procurar e apagar.",
-        "versao":  "1.0.0",
-        "tipo":  "componente",
-        "autor":  "Oficina",
-        "zip":  "plugins/basedados-web-1.0.0.zip",
-        "tipos":  [
-                      "web"
-                  ],
-        "gatilhos":  [
-                         "base de dados",
-                         "bases de dados",
-                         "indexeddb",
-                         "muitos registos",
-                         "base dados"
-                     ],
-        "sha256":  "41E3B9084C04935F1C6E65280498DA0A78375769EF2D367C4B9FCB6CB817E7AF"
-    },
-    {
-        "id":  "cloudflare-api",
-        "nome":  "Publicar a API na Cloudflare",
-        "descricao":  "Cria na tua conta Cloudflare a base de dados D1 e o Worker (a API) que o componente Dados na Cloudflare usa, e escreve o endereço e a chave no nuvem-config.js da app. Da primeira vez abre o navegador para entrares. Precisa do Node.js.",
-        "versao":  "1.0.0",
-        "tipo":  "comando",
-        "autor":  "Oficina",
-        "zip":  "plugins/cloudflare-api-1.0.0.zip",
-        "tipos":  [
-                      "web"
-                  ],
-        "gatilhos":  [
-
-                     ],
-        "sha256":  "19C4EBA2BEA9C561CA079B991203F3A09492FA54FB54423237FAA038E4A219CD"
-    },
-    {
-        "id":  "cloudflare-d1",
-        "nome":  "Dados na Cloudflare (D1)",
-        "descricao":  "Dados guardados na cloud da Cloudflare (D1, uma base de dados SQLite na internet), partilhados entre o PC, o telemóvel e outras pessoas. A API publica-se com o plug-in Publicar a API na Cloudflare (/publicar-api).",
-        "versao":  "1.0.0",
-        "tipo":  "componente",
-        "autor":  "Oficina",
-        "zip":  "plugins/cloudflare-d1-1.0.0.zip",
-        "tipos":  [
-                      "web"
-                  ],
-        "gatilhos":  [
-                         "cloudflare",
-                         "d1",
-                         "partilhar os dados",
-                         "dados partilhados",
-                         "sincronizar"
-                     ],
-        "sha256":  "3C03DC2BF3E9C898F75358A620004F9405CAD386D39C7010179EB35410A017C1"
-    },
-    {
-        "id":  "cloudflare-pages",
-        "nome":  "Publicar no Cloudflare Pages",
-        "descricao":  "Põe a página web na internet, grátis, num endereço https://\u003cnome\u003e.pages.dev, com o Cloudflare Pages (wrangler). Da primeira vez abre o navegador para entrares na tua conta Cloudflare. Precisa do Node.js.",
-        "versao":  "1.0.0",
-        "tipo":  "comando",
-        "autor":  "Oficina",
-        "zip":  "plugins/cloudflare-pages-1.0.0.zip",
-        "tipos":  [
-                      "web"
-                  ],
-        "gatilhos":  [
-
-                     ],
-        "sha256":  "44EC6DF7E02C140D40D7001CE30DA0ABC9226A2C737986B413F1CF53759D2FAE"
-    },
-    {
-        "id":  "codigos-qr",
-        "nome":  "Códigos QR (Windows)",
-        "descricao":  "Mostra e guarda códigos QR (um endereço, um texto, um contacto) numa app Windows, com o pacote QRCoder (licença MIT).",
-        "versao":  "1.0.0",
-        "tipo":  "componente",
-        "autor":  "Oficina",
-        "zip":  "plugins/codigos-qr-1.0.0.zip",
-        "tipos":  [
-                      "windows"
-                  ],
-        "gatilhos":  [
-                         "qr",
-                         "código qr",
-                         "codigo qr",
-                         "qrcode",
-                         "códigos qr"
-                     ],
-        "sha256":  "DE41E54DD7614337A5C7A43AC081DF9B59D48A11C4E2D071DADB72531D544D47"
-    },
-    {
-        "id":  "exportar-imprimir",
-        "nome":  "Exportar e imprimir (Windows)",
-        "descricao":  "Exportar listas para CSV (abre no Excel, com acentos certos) e imprimir uma parte da janela; para PDF escolhe a impressora Microsoft Print to PDF. Sem pacotes extra.",
-        "versao":  "1.0.0",
-        "tipo":  "componente",
-        "autor":  "Oficina",
-        "zip":  "plugins/exportar-imprimir-1.0.0.zip",
-        "tipos":  [
-                      "windows"
-                  ],
-        "gatilhos":  [
-                         "exportar",
-                         "excel",
-                         "csv",
-                         "imprimir",
-                         "impressão",
-                         "pdf"
-                     ],
-        "sha256":  "55716EDEC37C2EB6DBE4AD0187410987DF7926D8BD9007BA830F27C4826B0A7E"
-    },
-    {
-        "id":  "exportar-zip",
-        "nome":  "Exportar para ZIP",
-        "descricao":  "Guarda o código da app aberta num .zip em Documentos\\Oficina\\Exportados (sem bin, obj, .git nem .oficina), para enviar a alguém.",
-        "versao":  "1.0.0",
-        "tipo":  "comando",
-        "autor":  "Oficina",
-        "zip":  "plugins/exportar-zip-1.0.0.zip",
-        "tipos":  [
-
-                  ],
-        "gatilhos":  [
-
-                     ],
-        "sha256":  "E8FA4189BC89A3D1983E22B22BD6C9CAE1BBF0FEB4D2251C5FEFCA977FFB57E2"
-    },
-    {
-        "id":  "firebase-web",
-        "nome":  "Firebase (web)",
-        "descricao":  "Login e dados na cloud para páginas web com o Firebase (Firestore): entrar, registar, sair, guardar, ler, apagar e ouvir em tempo real. Cada utilizador só vê os seus dados.",
-        "versao":  "1.0.0",
-        "tipo":  "componente",
-        "autor":  "Oficina",
-        "zip":  "plugins/firebase-web-1.0.0.zip",
-        "tipos":  [
-                      "web"
-                  ],
-        "gatilhos":  [
-                         "firebase",
-                         "firestore"
-                     ],
-        "sha256":  "E072CCF0F7A1E6A9BFE0F7A549986971CB63C8C6956874AA74AE5A53001BBF0D"
-    },
-    {
-        "id":  "icones",
-        "nome":  "Ícones em todos os tamanhos",
-        "descricao":  "Faz os ícones da app em todos os tamanhos a partir de icon.png (ou icone.png, logo.png). Sem imagem, desenha um ícone com a primeira letra do nome. Windows: icon.ico (16 a 256). Web: favicon.ico, icone-192.png, icone-512.png e a ligação no index.html.",
-        "versao":  "1.0.0",
-        "tipo":  "comando",
-        "autor":  "Oficina",
-        "zip":  "plugins/icones-1.0.0.zip",
-        "tipos":  [
-                      "windows",
-                      "web"
-                  ],
-        "gatilhos":  [
-
-                     ],
-        "sha256":  "AD3081B967ABA0B420BF5580C9955F621BEBD753B16E6BD088D466A4C944C7E7"
-    },
-    {
-        "id":  "portugues-pt",
-        "nome":  "Português de Portugal",
-        "descricao":  "Verificação: nos textos que a app mostra (XAML, HTML e textos entre aspas), apanha palavras do português do Brasil (aplicativo, tela, salvar, usuário, arquivo, deletar...) e diz a palavra de Portugal.",
-        "versao":  "1.0.0",
-        "tipo":  "verificacao",
-        "autor":  "Oficina",
-        "zip":  "plugins/portugues-pt-1.0.0.zip",
-        "tipos":  [
-
-                  ],
-        "gatilhos":  [
-
-                     ],
-        "sha256":  "D60431273E38742193D0AEAF3249BF24B93293B87FE2C17E3B20CCB6582F54A7"
-    },
-    {
-        "id":  "segredos",
-        "nome":  "Segredos no código",
-        "descricao":  "Verificação: recusa código com chaves privadas, ficheiros de conta de serviço do Firebase, tokens do GitHub, da Cloudflare, da OpenAI ou da AWS e palavras-passe escritas no código. A configuração web do Firebase (apiKey) é pública e não conta.",
-        "versao":  "1.0.0",
-        "tipo":  "verificacao",
-        "autor":  "Oficina",
-        "zip":  "plugins/segredos-1.0.0.zip",
-        "tipos":  [
-
-                  ],
-        "gatilhos":  [
-
-                     ],
-        "sha256":  "3A5180125FA970521A522411FC2F84CD104AE2F32F71A1467297A48CE1450518"
-    },
-    {
-        "id":  "sqlite-python",
-        "nome":  "Base de dados SQLite (Python)",
-        "descricao":  "Uma base de dados local pronta para scripts e apps Python (sqlite3, que já vem com o Python): guardar, ler, procurar e apagar.",
-        "versao":  "1.1.0",
-        "tipo":  "componente",
-        "autor":  "Oficina",
-        "zip":  "plugins/sqlite-python-1.1.0.zip",
-        "tipos":  [
-                      "python"
-                  ],
-        "gatilhos":  [
-                         "base de dados",
-                         "bases de dados",
-                         "sqlite",
-                         "muitos registos",
-                         "base dados"
-                     ],
-        "sha256":  "3F9E2360040850A217AEF9FFB1221120877B738BD3DD6D4E7826C753D75F413B"
-    },
-    {
-        "id":  "sqlite-windows",
-        "nome":  "Base de dados SQLite (Windows)",
-        "descricao":  "Uma base de dados local pronta para apps Windows: guardar, ler, procurar e apagar registos, num ficheiro ao lado do programa. A IA só chama os métodos.",
-        "versao":  "1.1.0",
-        "tipo":  "componente",
-        "autor":  "Oficina",
-        "zip":  "plugins/sqlite-windows-1.1.0.zip",
-        "tipos":  [
-                      "windows"
-                  ],
-        "gatilhos":  [
-                         "base de dados",
-                         "bases de dados",
-                         "sqlite",
-                         "muitos registos",
-                         "base dados"
-                     ],
-        "sha256":  "5F9C3233575C0A1DA181A312F1B54E52AB4EBD99A2AAFBBB5B61BF31C3B4CE2B"
-    },
-    {
-        "id":  "supabase-web",
-        "nome":  "Supabase (web)",
-        "descricao":  "Login e dados na cloud para páginas web com o Supabase (base de dados Postgres): entrar, registar, sair, guardar, ler e apagar. Cada utilizador só vê os seus dados.",
-        "versao":  "1.0.0",
-        "tipo":  "componente",
-        "autor":  "Oficina",
-        "zip":  "plugins/supabase-web-1.0.0.zip",
-        "tipos":  [
-                      "web"
-                  ],
-        "gatilhos":  [
-                         "supabase"
-                     ],
-        "sha256":  "CD2A4D6F5AC3BD10FAD5BBF18FDF35DA777B24AC05CEE749361D4EE732076858"
-    },
-    {
-        "id":  "textos-acessiveis",
-        "nome":  "Textos acessíveis",
-        "descricao":  "Regras para a IA: botões com nome para leitores de ecrã, imagens com texto alternativo e letra legível.",
-        "versao":  "1.0.0",
-        "tipo":  "regras",
-        "autor":  "Oficina",
-        "zip":  "plugins/textos-acessiveis-1.0.0.zip",
-        "tipos":  [
-
-                  ],
-        "gatilhos":  [
-
-                     ],
-        "sha256":  "8B0D4328619EA6A900165DB0598406E25F5CDF5FD03AA36025D36FDE646E6289"
-    }
+  {
+    "id": "acentos-estragados",
+    "nome": "Acentos estragados",
+    "descricao": "Verificação: procura textos com acentos estragados pela codificação errada (Ã©, Ã£, â€ ou �) nos ficheiros da app.",
+    "versao": "1.0.0",
+    "tipo": "verificacao",
+    "autor": "Oficina",
+    "zip": "plugins/acentos-estragados-1.0.0.zip",
+    "tipos": [],
+    "gatilhos": [],
+    "sha256": "8D1F56B0C13D99E596727AEF873DB48208AEAB6CDFCB477BCF54A8131ACF1485"
+  },
+  {
+    "id": "basedados-web",
+    "nome": "Base de dados no navegador (web)",
+    "descricao": "Uma base de dados pronta para páginas web (IndexedDB), que aguenta muitos registos ao contrário do localStorage: guardar, ler, procurar e apagar.",
+    "versao": "1.0.0",
+    "tipo": "componente",
+    "autor": "Oficina",
+    "zip": "plugins/basedados-web-1.0.0.zip",
+    "tipos": [
+      "web"
+    ],
+    "gatilhos": [
+      "base de dados",
+      "bases de dados",
+      "indexeddb",
+      "muitos registos",
+      "base dados"
+    ],
+    "sha256": "05D6A6EC73D90BEB7CE8774962B79E0AF77B7FCD5118134952A32FF8CDAAE6BD"
+  },
+  {
+    "id": "cloudflare-api",
+    "nome": "Publicar a API na Cloudflare",
+    "descricao": "Cria na tua conta Cloudflare a base de dados D1 e o Worker (a API) que o componente Dados na Cloudflare usa, e escreve o endereço e a chave no nuvem-config.js da app. Da primeira vez abre o navegador para entrares. Precisa do Node.js.",
+    "versao": "1.0.0",
+    "tipo": "comando",
+    "autor": "Oficina",
+    "zip": "plugins/cloudflare-api-1.0.0.zip",
+    "tipos": [
+      "web"
+    ],
+    "gatilhos": [],
+    "sha256": "DD9A285F905C0E125581C87FD968920B3C5805452800D4B315EC936D4A2EF307"
+  },
+  {
+    "id": "cloudflare-d1",
+    "nome": "Dados na Cloudflare (D1)",
+    "descricao": "Dados guardados na cloud da Cloudflare (D1, uma base de dados SQLite na internet), partilhados entre o PC, o telemóvel e outras pessoas. A API publica-se com o plug-in Publicar a API na Cloudflare (/publicar-api).",
+    "versao": "1.0.0",
+    "tipo": "componente",
+    "autor": "Oficina",
+    "zip": "plugins/cloudflare-d1-1.0.0.zip",
+    "tipos": [
+      "web"
+    ],
+    "gatilhos": [
+      "cloudflare",
+      "d1",
+      "partilhar os dados",
+      "dados partilhados",
+      "sincronizar"
+    ],
+    "sha256": "B8BAE5D3982D1298311431EB2ED9438F110E8A6608AEDA157F2DB6ED184C9986"
+  },
+  {
+    "id": "cloudflare-pages",
+    "nome": "Publicar no Cloudflare Pages",
+    "descricao": "Põe a página web na internet, grátis, num endereço https://<nome>.pages.dev, com o Cloudflare Pages (wrangler). Da primeira vez abre o navegador para entrares na tua conta Cloudflare. Precisa do Node.js.",
+    "versao": "1.0.0",
+    "tipo": "comando",
+    "autor": "Oficina",
+    "zip": "plugins/cloudflare-pages-1.0.0.zip",
+    "tipos": [
+      "web"
+    ],
+    "gatilhos": [],
+    "sha256": "D7301E7234541F744E0D306C11182CD256E50C92F9794FBC33EC089342D74D7F"
+  },
+  {
+    "id": "codigos-qr",
+    "nome": "Códigos QR (Windows)",
+    "descricao": "Mostra e guarda códigos QR (um endereço, um texto, um contacto) numa app Windows, com o pacote QRCoder (licença MIT).",
+    "versao": "1.0.0",
+    "tipo": "componente",
+    "autor": "Oficina",
+    "zip": "plugins/codigos-qr-1.0.0.zip",
+    "tipos": [
+      "windows"
+    ],
+    "gatilhos": [
+      "qr",
+      "código qr",
+      "codigo qr",
+      "qrcode",
+      "códigos qr"
+    ],
+    "sha256": "34BF3AD70033837F80166F686BAAD23B6F36419595D91EA4D73E990E74D1835D"
+  },
+  {
+    "id": "exportar-imprimir",
+    "nome": "Exportar e imprimir (Windows)",
+    "descricao": "Exportar listas para CSV (abre no Excel, com acentos certos) e imprimir uma parte da janela; para PDF escolhe a impressora Microsoft Print to PDF. Sem pacotes extra.",
+    "versao": "1.0.0",
+    "tipo": "componente",
+    "autor": "Oficina",
+    "zip": "plugins/exportar-imprimir-1.0.0.zip",
+    "tipos": [
+      "windows"
+    ],
+    "gatilhos": [
+      "exportar",
+      "excel",
+      "csv",
+      "imprimir",
+      "impressão",
+      "pdf"
+    ],
+    "sha256": "668DD9C0AFB54A0B661637A95B62BFCF451B7E51B2ED1ED998EBA1CA95E29A52"
+  },
+  {
+    "id": "exportar-zip",
+    "nome": "Exportar para ZIP",
+    "descricao": "Guarda o código da app aberta num .zip em Documentos\\Oficina\\Exportados (sem bin, obj, .git nem .oficina), para enviar a alguém.",
+    "versao": "1.0.0",
+    "tipo": "comando",
+    "autor": "Oficina",
+    "zip": "plugins/exportar-zip-1.0.0.zip",
+    "tipos": [],
+    "gatilhos": [],
+    "sha256": "83B89960247F0938D5C33B811F251F6D1CAE2BD074F0E9C6400CB97CCFAC77CB"
+  },
+  {
+    "id": "firebase-web",
+    "nome": "Firebase (web)",
+    "descricao": "Login e dados na cloud para páginas web com o Firebase (Firestore): entrar, registar, sair, guardar, ler, apagar e ouvir em tempo real. Cada utilizador só vê os seus dados.",
+    "versao": "1.0.0",
+    "tipo": "componente",
+    "autor": "Oficina",
+    "zip": "plugins/firebase-web-1.0.0.zip",
+    "tipos": [
+      "web"
+    ],
+    "gatilhos": [
+      "firebase",
+      "firestore"
+    ],
+    "sha256": "C807CCF46396EE33F8866FBE203F21D93AF24B4C88A2BD49474D502B8F387DF0"
+  },
+  {
+    "id": "icones",
+    "nome": "Ícones em todos os tamanhos",
+    "descricao": "Faz os ícones da app em todos os tamanhos a partir de icon.png (ou icone.png, logo.png). Sem imagem, desenha um ícone com a primeira letra do nome. Windows: icon.ico (16 a 256). Web: favicon.ico, icone-192.png, icone-512.png e a ligação no index.html.",
+    "versao": "1.0.0",
+    "tipo": "comando",
+    "autor": "Oficina",
+    "zip": "plugins/icones-1.0.0.zip",
+    "tipos": [
+      "windows",
+      "web"
+    ],
+    "gatilhos": [],
+    "sha256": "BF2301B527ED62927F4BE404BB565304901B847A7ADBC80355198BC1C19F6294"
+  },
+  {
+    "id": "portugues-pt",
+    "nome": "Português de Portugal",
+    "descricao": "Verificação: nos textos que a app mostra (XAML, HTML e textos entre aspas), apanha palavras do português do Brasil (aplicativo, tela, salvar, usuário, arquivo, deletar...) e diz a palavra de Portugal.",
+    "versao": "1.0.0",
+    "tipo": "verificacao",
+    "autor": "Oficina",
+    "zip": "plugins/portugues-pt-1.0.0.zip",
+    "tipos": [],
+    "gatilhos": [],
+    "sha256": "83A4C9713EDAA412FA03DC599A67F1434DBD564FE09F60862480BD2EB7D02F28"
+  },
+  {
+    "id": "segredos",
+    "nome": "Segredos no código",
+    "descricao": "Verificação: recusa código com chaves privadas, ficheiros de conta de serviço do Firebase, tokens do GitHub, da Cloudflare, da OpenAI ou da AWS e palavras-passe escritas no código. A configuração web do Firebase (apiKey) é pública e não conta.",
+    "versao": "1.0.0",
+    "tipo": "verificacao",
+    "autor": "Oficina",
+    "zip": "plugins/segredos-1.0.0.zip",
+    "tipos": [],
+    "gatilhos": [],
+    "sha256": "8B3527296892BFAB27951FB2E1D61FF2BFA12AE3BD107CE750F2F2110DC9F7E6"
+  },
+  {
+    "id": "sqlite-python",
+    "nome": "Base de dados SQLite (Python)",
+    "descricao": "Uma base de dados local pronta para scripts e apps Python (sqlite3, que já vem com o Python): guardar, ler, procurar e apagar.",
+    "versao": "1.1.0",
+    "tipo": "componente",
+    "autor": "Oficina",
+    "zip": "plugins/sqlite-python-1.1.0.zip",
+    "tipos": [
+      "python"
+    ],
+    "gatilhos": [
+      "base de dados",
+      "bases de dados",
+      "sqlite",
+      "muitos registos",
+      "base dados"
+    ],
+    "sha256": "FD6F542F58FA04005DE5C7DB210D01CA4C9E2DAF5ADE620957F695EE976937A8"
+  },
+  {
+    "id": "sqlite-windows",
+    "nome": "Base de dados SQLite (Windows)",
+    "descricao": "Uma base de dados local pronta para apps Windows: guardar, ler, procurar e apagar registos, num ficheiro ao lado do programa. A IA só chama os métodos.",
+    "versao": "1.1.0",
+    "tipo": "componente",
+    "autor": "Oficina",
+    "zip": "plugins/sqlite-windows-1.1.0.zip",
+    "tipos": [
+      "windows"
+    ],
+    "gatilhos": [
+      "base de dados",
+      "bases de dados",
+      "sqlite",
+      "muitos registos",
+      "base dados"
+    ],
+    "sha256": "7C4B4C62F73C537865B0F54FBF9D9A984E87566FD19903B04B7700784AF525FA"
+  },
+  {
+    "id": "supabase-web",
+    "nome": "Supabase (web)",
+    "descricao": "Login e dados na cloud para páginas web com o Supabase (base de dados Postgres): entrar, registar, sair, guardar, ler e apagar. Cada utilizador só vê os seus dados.",
+    "versao": "1.0.0",
+    "tipo": "componente",
+    "autor": "Oficina",
+    "zip": "plugins/supabase-web-1.0.0.zip",
+    "tipos": [
+      "web"
+    ],
+    "gatilhos": [
+      "supabase"
+    ],
+    "sha256": "2D3EC70C68D911802FFB8A37AC076929FF11A5B027359E78133E11ABE93BF6A3"
+  },
+  {
+    "id": "textos-acessiveis",
+    "nome": "Textos acessíveis",
+    "descricao": "Regras para a IA: botões com nome para leitores de ecrã, imagens com texto alternativo e letra legível.",
+    "versao": "1.0.0",
+    "tipo": "regras",
+    "autor": "Oficina",
+    "zip": "plugins/textos-acessiveis-1.0.0.zip",
+    "tipos": [],
+    "gatilhos": [],
+    "sha256": "E38CC55FA8B583286CF86450BABED8EC5738937D8284A84BC2526FBD63285F02"
+  }
 ]
